@@ -1,0 +1,12 @@
+/Suepercan_Win_TR_pre-installed/
+/Suepercan_Win_TR_Setup/
+/analysis/
+/build*/
+/assets/
+*.user
+/.cache/
+/dist/
+/Goal
+compile_commands.json
+__pycache__/
+*.pyc

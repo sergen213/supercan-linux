@@ -1,0 +1,562 @@
+[
+  {
+    "path": "AutoPlay/Audio/menu_button0.ogg",
+    "size": 4835,
+    "sha256": "a25ed05a559537de55a51dce2a5204fbc64f78d8c3a6b54a14c84cb5caac0ecb"
+  },
+  {
+    "path": "AutoPlay/Audio/menu_button1.ogg",
+    "size": 7082,
+    "sha256": "0789f71d00b39c4f5a22d1e680e78e11a2c3f6bcbd4408546a4b51841a0cb3fa"
+  },
+  {
+    "path": "AutoPlay/Audio/menu_effect0.ogg",
+    "size": 14717,
+    "sha256": "4a3a52b14bdff4111933476b943b1027b1eab3be4a6a2eb3dc23cce141086fd5"
+  },
+  {
+    "path": "AutoPlay/Audio/menu_effect1.ogg",
+    "size": 29439,
+    "sha256": "9f84fb9e3e90e1dedddcc0a60704c6839a7bd16f9fd8f029805fb5b92b1e6789"
+  },
+  {
+    "path": "AutoPlay/Audio/menu_error.ogg",
+    "size": 10362,
+    "sha256": "90b55bc8107fef64d7d613bd122ea68ece4644b9fd50ad43bfd5f38dd43000c6"
+  },
+  {
+    "path": "AutoPlay/Audio/menu_music.ogg",
+    "size": 1844714,
+    "sha256": "052c075bc3a1f5c29795d0bed31104e4febbf048539b0e73b2f8e69d97a89a0c"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_ayar.btn",
+    "size": 6206,
+    "sha256": "b970aa5956af6cbee94f566dddcfcf5a283584179d14b7a6ab4b8fd52b0ad100"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_ayarbul.btn",
+    "size": 2510,
+    "sha256": "be1595f4c25cc51dd0be660c599f911a4ca601f3ee68c1918d9d8168a36ccd0b"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_back.btn",
+    "size": 3487,
+    "sha256": "d4394a253851e894e7fbb3a30d064ccb87b8f342d0596a9d94f018d83438ba5d"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_close.btn",
+    "size": 4991,
+    "sha256": "e1c735a56f0df8ccbb7cc1ec88031337a623296866ae45c66e70b9d7a5f8796e"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_detay.btn",
+    "size": 6716,
+    "sha256": "2efeb0aadf74bbb37d96cae68659f5e5363b338c62ac586513b410e01f165542"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_exit.btn",
+    "size": 5586,
+    "sha256": "9823d37fc37716718647d6be93c0076e6e8fbf660fddebc1d59e9707ca4c4fb8"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_help.btn",
+    "size": 6171,
+    "sha256": "64c5e0c75459570f73791fd3c0b5a62576eeca44ab1725419b18631c19f77acb"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_min.btn",
+    "size": 2936,
+    "sha256": "6c63a396c331e39abdc0a8a24bb25a4a99cf332030a7ca26424e9e2ae1a7037c"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_onay.btn",
+    "size": 12562,
+    "sha256": "26c3ac8b4c48992f549712a875c9bf672392823de0da9bc067b6300d6d3d4517"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_photo.btn",
+    "size": 7284,
+    "sha256": "32346c30aeae258845e9add79ad69f5a38ef81666b7ddb578151bda53f32dfbe"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_run.btn",
+    "size": 6542,
+    "sha256": "bb96ba6764d27c5f3f55ce24ec1609a71260721f3c46b1a6cad687d0fa0b24d9"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_sag.btn",
+    "size": 2074,
+    "sha256": "baeaa7b6dd2707d457622b13c3de3996b3289ef1ebeb9913a4c897346352ca9e"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_save.btn",
+    "size": 3819,
+    "sha256": "dd0532d1152ab5fd07aaf7fb33cc81ee599f5f473b5fef7ef20e7ae22a41f338"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_skor.btn",
+    "size": 7019,
+    "sha256": "44a5f77438f60ec0f1fe9b7751cd2cc9e0f944cab64c27afcf03cb778060f5f0"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_sol.btn",
+    "size": 2085,
+    "sha256": "85e3a5b33af6b2a68afddd8ec14610df9f02d35f4d2910393e5c826c5fd1d5de"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_uyeipt.btn",
+    "size": 3581,
+    "sha256": "df95dc138f3c6aa8528fa7cac6a961df761cc0f07a1fbf8c46055893ba072192"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_uyelik.btn",
+    "size": 2379,
+    "sha256": "bff5ce821f2228997e4821ccca974ac4a998a828ac3e60a1c1e7b44e79cb9659"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_uyetmm.btn",
+    "size": 3759,
+    "sha256": "01a7264ee4323ac765c0ff22adbf804fe5fb68451cc2c800d3c9b7f45e5758bd"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_web.btn",
+    "size": 6673,
+    "sha256": "02bd7e4a3c438b1c0413e1b22a376073c27890eff34841e4d8b1d17e69213afa"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_wndipt.btn",
+    "size": 4246,
+    "sha256": "69f9f121606a9984602037221aeafe48ff44a27f4c525f733e5d63eb7c568fe3"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_wndno.btn",
+    "size": 4354,
+    "sha256": "ffcb77dfd1af71354c72b4fe14f13029322cdda36d51579bfef824e7d91e2e8f"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_wndtmm.btn",
+    "size": 4460,
+    "sha256": "50ba4a6a6b26b3ad5e404141e807ef3a7be8e7019d241d3b3dd2c98689c82caf"
+  },
+  {
+    "path": "AutoPlay/Buttons/buton_wndyes.btn",
+    "size": 4149,
+    "sha256": "870f7a1e3a869912e0cbbded39216d89460cd7b8be7b86de6a452ecf45975b40"
+  },
+  {
+    "path": "AutoPlay/Icons/SuperCan_icon1.ico",
+    "size": 2238,
+    "sha256": "177ded26f0ec45a6078ccdd5f2ffe5c743ad60d1bc6c3e323a05c89f35f74b1c"
+  },
+  {
+    "path": "AutoPlay/Icons/wndwicn.ico",
+    "size": 2238,
+    "sha256": "be0a08c310a3f11136767ccd8ad87de177589aa666a6e0fd5d590a2e27823c2e"
+  },
+  {
+    "path": "AutoPlay/Images/menu_ayarlar.jpg",
+    "size": 61755,
+    "sha256": "53cfb54f1f3be1e41e0b89bdb7b2e4b15cc15495029cf4c1903d78d2c65eeba9"
+  },
+  {
+    "path": "AutoPlay/Images/menu_canan.jpg",
+    "size": 459279,
+    "sha256": "bc9dda3a7bdf5c9f11358d871668e83cce9608a7ebc185d9a637e2f12b901f0c"
+  },
+  {
+    "path": "AutoPlay/Images/menu_detaylar.jpg",
+    "size": 71419,
+    "sha256": "3e60e12b9ec79581e696d409a6ad0ae4d3a73da09db48bcc48f6392721656d81"
+  },
+  {
+    "path": "AutoPlay/Images/menu_login.jpg",
+    "size": 89568,
+    "sha256": "494bf1e6f196d20b4f241968e3c32ea760e3701402303454105383f94c41b3c1"
+  },
+  {
+    "path": "AutoPlay/Images/menu_siyah.jpg",
+    "size": 19100,
+    "sha256": "4df71a5258857d7d48cd54030670dc53fd09c38022ee5d4fd9089da3bc171e97"
+  },
+  {
+    "path": "AutoPlay/Images/menu_taban.jpg",
+    "size": 420595,
+    "sha256": "2bc338c14e6c5581ed61ef75d2c7b0e3a6f556ddb564e3dcc46ebd9ab4fe5b48"
+  },
+  {
+    "path": "AutoPlay/Images/menu_uyari.jpg",
+    "size": 312610,
+    "sha256": "c72b94c430138bf6fafc303dec6a66e50ef4a54a7e2b6d78e31962af8dba3f73"
+  },
+  {
+    "path": "AutoPlay/SuperCan_Oyna.cdd",
+    "size": 2118738,
+    "sha256": "e4560ee55a67b77bf7f78e9474a2c847b4ecc0969bfd28ce40f9b06bd6824332"
+  },
+  {
+    "path": "AutoPlay/update_menu.cdd",
+    "size": 436572,
+    "sha256": "8c33a26fc15b319db9fd54bc80ac53f4bb29ce2695b75532d49ba314e33bb0ac"
+  },
+  {
+    "path": "Driver/PhysX_9.10.0513_SystemSoftware.exe",
+    "size": 34013024,
+    "sha256": "449ad1fd72e9ceb6738a921fd803d3da1671048e49b0f4248fa7bb9bde3a4732"
+  },
+  {
+    "path": "Game/32.ico",
+    "size": 2238,
+    "sha256": "e8937855aa785d34a41d20dd57e026493f2e479d50f0800315ce5a988e2e172a"
+  },
+  {
+    "path": "Game/Data/doku_m0.gen",
+    "size": 8135196,
+    "sha256": "34ff8304005a3fb3574021cb4df69854a25ddb796728e68baf4de29784ae5632"
+  },
+  {
+    "path": "Game/Data/doku_m1.gen",
+    "size": 29464024,
+    "sha256": "9ce47279e2c78e888d21d3a04606d3eb5fc1d4c6ebfcc573a3b734891a6d4b3c"
+  },
+  {
+    "path": "Game/Data/doku_m2.gen",
+    "size": 94432093,
+    "sha256": "e86721a09da94c8971b9fb5e659dee6bf0bfd05f1aae60ca6b38a0671ba053e5"
+  },
+  {
+    "path": "Game/Data/doku_mg.gen",
+    "size": 8364645,
+    "sha256": "bcabf6ae27c3a7ae6effe9d133c5c95543246c9ee71f0561205a1c3eca18c5cd"
+  },
+  {
+    "path": "Game/Data/doku_p0.gen",
+    "size": 2866806,
+    "sha256": "b534525170ed7cc3c606a96a05354b9fcbd51d24ae6a9b6973b7e2d94ef80535"
+  },
+  {
+    "path": "Game/Data/doku_p1.gen",
+    "size": 2921700,
+    "sha256": "44a90d71d98a4d9bf35ec710c9d1918c4589aa162d8f9d0813e628b8a09080a9"
+  },
+  {
+    "path": "Game/Data/doku_pf0.gen",
+    "size": 699153,
+    "sha256": "6c90efd9843acc79107cf4e4758011b4dcca63ecb182e95810887020fb75699f"
+  },
+  {
+    "path": "Game/Data/doku_pf1.gen",
+    "size": 705060,
+    "sha256": "192c14b545b4ada947814c2871d0d4f03d002874b7203a56f6c7e354179c5378"
+  },
+  {
+    "path": "Game/Data/doku_pfg.gen",
+    "size": 758338,
+    "sha256": "63cf26fa9da5c18a102f8560b73aa888a49b6028941d158ad9784d2de786e6df"
+  },
+  {
+    "path": "Game/Data/doku_pg.gen",
+    "size": 10107724,
+    "sha256": "7665edd028844112ba4b99b70b65b5a10ad3ccf60e374ba45529372f49a3bc4f"
+  },
+  {
+    "path": "Game/Data/doku_t0.gen",
+    "size": 3028549,
+    "sha256": "14b306e4f7d56978a7ff04d612ffd58507f7d7b817dc593d32c362b08e2e7639"
+  },
+  {
+    "path": "Game/Data/doku_t1.gen",
+    "size": 12133548,
+    "sha256": "478e71a2c8d525cbba1f8c17ba81b771b377a6999f9d84fe06538b6004c514f6"
+  },
+  {
+    "path": "Game/Data/doku_t2.gen",
+    "size": 31844252,
+    "sha256": "eb7bcd02f40b38fab2166993f06933193c2395eb4dd9f236c25ea5e691a423e4"
+  },
+  {
+    "path": "Game/Data/doku_tg.gen",
+    "size": 445773,
+    "sha256": "77ba3eaccc0618a0e5c1fd9a233b5fc130eaac0b7168d831f6fa51bff312e93e"
+  },
+  {
+    "path": "Game/Data/editor_v0.gen",
+    "size": 132216,
+    "sha256": "56ff0cf48a9a5945ee9d6f401818fe0e3ce9f0e072284f13e9bf088ebfcc371f"
+  },
+  {
+    "path": "Game/Data/harita_v0.gen",
+    "size": 247690,
+    "sha256": "aba4e9409317de348be7f91efb8f7a3fada4f3d4779055ffc17046ff121e82b2"
+  },
+  {
+    "path": "Game/Data/model_v0.gen",
+    "size": 66363580,
+    "sha256": "dd7fadeb1b86f8df48e21a159a79cf5707fe94c7af827eb0c7d85e031a84e93c"
+  },
+  {
+    "path": "Game/Data/ses_v0.gen",
+    "size": 34080262,
+    "sha256": "1292651c05fb9013a22ebd7214e95887109ea65bd0a29cf824415cd89e2a6a7a"
+  },
+  {
+    "path": "Game/Data/shader_f1.gen",
+    "size": 186216,
+    "sha256": "6a571ee1d6441c6510c8f1010abfb0749367549546aac4efb69cfa33cc9018d2"
+  },
+  {
+    "path": "Game/Data/shader_f2.gen",
+    "size": 230180,
+    "sha256": "c85b3d498cef17f46f065fdb6aada4ee508e867bc54be92a9f7137d03bc45dce"
+  },
+  {
+    "path": "Game/Data/shader_f3.gen",
+    "size": 246725,
+    "sha256": "fb6921adb6b2e582431d399d09d8c216bb457792ee978d44d105e7dcc42a9776"
+  },
+  {
+    "path": "Game/Data/shader_fs.gen",
+    "size": 545463,
+    "sha256": "7c391692d388086a2bd0a844313e19e5a6443032f988ef95c966d73a90cd2fef"
+  },
+  {
+    "path": "Game/Data/update_v0.gen",
+    "size": 600481,
+    "sha256": "3cca4d5712301387bee3d738d219f5a29d66337735c8c9e04088dae052bb366b"
+  },
+  {
+    "path": "Game/Data/video_p0.gen",
+    "size": 75046161,
+    "sha256": "ef25c796cb0dbf42d15f31d195867cb07ca8fe540e54055effed6878eb4ac325"
+  },
+  {
+    "path": "Game/NxCharacter.dll",
+    "size": 124256,
+    "sha256": "89a053765828dd98b2aed70f123f8fdd44a64f25571fecd7d2649594f9a4ad1c"
+  },
+  {
+    "path": "Game/PhysXCooking.dll",
+    "size": 374112,
+    "sha256": "870b0e948468484360370fc893d103ff48e4edd7e684568759be3808c2f800ce"
+  },
+  {
+    "path": "Game/PhysXLoader.dll",
+    "size": 71008,
+    "sha256": "b360267853c8c99220d416adad77eb488fc44a89acca59823a8b7516bd70a238"
+  },
+  {
+    "path": "Game/Video/Sobee_Studios.wmv",
+    "size": 773443,
+    "sha256": "b7db780a0e2cfc740c0bcdcb2c2685e2e8d2d79178bdf7d7311efab0281ca76d"
+  },
+  {
+    "path": "Game/acknet.dll",
+    "size": 284672,
+    "sha256": "1cbde9cbc2530efefce18f9464776b3518df235a8a4763f03b97572af41db7aa"
+  },
+  {
+    "path": "Game/acknex.dll",
+    "size": 2277376,
+    "sha256": "83b39f0e1136b5d4664036f1b5360ece041a51b5c1ab417e4ec82cd8b3bc71d3"
+  },
+  {
+    "path": "Game/acknex.wdf",
+    "size": 211249,
+    "sha256": "274f4eaf61add2bf19dbc93a8bd4a0ab9ed509505d2ca3463439b435d947d248"
+  },
+  {
+    "path": "Game/ackphysX.dll",
+    "size": 177152,
+    "sha256": "724409e88210479472328a0d6a526c2a0fa3e4805997cf7221d3809950ed6487"
+  },
+  {
+    "path": "Game/color.dll",
+    "size": 49152,
+    "sha256": "1020dc1d031ab3efe375ea9b2bbdd0e40dbe40ddf0386dcf698f88ea81e3d78b"
+  },
+  {
+    "path": "Game/d3dx9_30.dll",
+    "size": 2388176,
+    "sha256": "5edeed79f2359527a55b8189cfa8b9b121cd608d44eead905a0f3436938ad532"
+  },
+  {
+    "path": "Game/d3dx9_42.dll",
+    "size": 1892184,
+    "sha256": "f8b9cfab7fffbc8f98e41aa439d72921dc180634a1febca2a9d41a0df35d3472"
+  },
+  {
+    "path": "Game/fmod.dll",
+    "size": 162816,
+    "sha256": "1e08da161cf78746304a834973971ee47a24817ee4e28df74e3f37dbbb383b22"
+  },
+  {
+    "path": "Game/fmod3Wrapper.dll",
+    "size": 172032,
+    "sha256": "88c21f7121f5d401d58e6c079e6056237e26e31660c71f1401f774414f7eb6f9"
+  },
+  {
+    "path": "Game/supercan.exe",
+    "size": 2379586,
+    "sha256": "aa91bd3b6d5ef81d82e4748c14e18a260e6090998b1ad3698dbd7a34ebb0c3b4"
+  },
+  {
+    "path": "Game/supercan.wdl",
+    "size": 1041,
+    "sha256": "d6409c8224f3e4f111916a642dd594f353ba2a2cd0633b022a3e330e745af2ff"
+  },
+  {
+    "path": "Game/test_grafik.exe",
+    "size": 372678,
+    "sha256": "4a9a738e03e05839b34595cf23616e750e3cc7464103a8c0a7ee2aad86a2a1d1"
+  },
+  {
+    "path": "Game/test_grafik.wdl",
+    "size": 776,
+    "sha256": "52da72ab520928a15c0db506a1b524608f344fb84ea4e8f7220dc6d427e915e8"
+  },
+  {
+    "path": "Game/test_shader.exe",
+    "size": 146612,
+    "sha256": "7f7f2da4b8c1e4f067a4f104f234ad466f86cb52d101adfa0f2967694462e885"
+  },
+  {
+    "path": "SuperCan_Oyna.exe$0",
+    "size": 2696192,
+    "sha256": "0fd8e0d2b295ab4539b328b50c11604b5cf09382d932a031c08b6ede92f1b0cf"
+  },
+  {
+    "path": "SuperCan_Oyna.exe$1",
+    "size": 2696192,
+    "sha256": "0fd8e0d2b295ab4539b328b50c11604b5cf09382d932a031c08b6ede92f1b0cf"
+  },
+  {
+    "path": "Yardim.html",
+    "size": 68913,
+    "sha256": "f70caac9bdbaca54dea454b9b82b6f183b229bf9b44fd3464ab9680ac8f08d4d"
+  },
+  {
+    "path": "Yardim_F.html",
+    "size": 69341,
+    "sha256": "306dcf9f00c9b8d73979c971b030f971a7868c877e8cbbba4eaa00e87888c74d"
+  },
+  {
+    "path": "Yardim_files/Marvel_Comics.jpg",
+    "size": 24040,
+    "sha256": "bdb155a3b1ae9188955901135c5d40fca8af20e5a216df8b1e576c8ac1104bef"
+  },
+  {
+    "path": "Yardim_files/autorun.jpg",
+    "size": 194643,
+    "sha256": "cce3867c3e4dc77de64f4f22cc166e4cd465653b295b2c58944a197e665bfb29"
+  },
+  {
+    "path": "Yardim_files/autorun1.jpg",
+    "size": 199497,
+    "sha256": "5dfcef246d81252320d1fc13ac867709e661aae1ad3b187d855e5df643fbf0a4"
+  },
+  {
+    "path": "Yardim_files/autorun2.jpg",
+    "size": 206883,
+    "sha256": "32931153555dce229d73b3714f34670864a474da7d42bb7f035dc81d5db0d45a"
+  },
+  {
+    "path": "Yardim_files/buttons.jpg",
+    "size": 97450,
+    "sha256": "ca6b317b77b7b70494b8498bcc42e62bcb2ef3e84a313199a2cec86b76e2cb0c"
+  },
+  {
+    "path": "Yardim_files/fbuttons.jpg",
+    "size": 103951,
+    "sha256": "42b8c3b25de8c6df2e111c8b2754d1d9b343502860a77c51386aa4907c9a23a7"
+  },
+  {
+    "path": "Yardim_files/fkombo1.jpg",
+    "size": 65055,
+    "sha256": "efbdd53b85b4c89a8014487063253fd0a0092c2fa4ae77fe6aa0b34a9abb3de6"
+  },
+  {
+    "path": "Yardim_files/fkombo2.jpg",
+    "size": 54998,
+    "sha256": "68419b7fd117ada58f46ccc01f2eca0701ac659236e6e22000591957bbb57e8d"
+  },
+  {
+    "path": "Yardim_files/fkombo3.jpg",
+    "size": 67207,
+    "sha256": "8f765e3d72e200567c8efbf4a6e4bfbccca03e725469a035bfe12bbafa8c9649"
+  },
+  {
+    "path": "Yardim_files/gosterge.png",
+    "size": 136514,
+    "sha256": "43d1c1c4e140376fe242443469ee55efcb412513f23fe5190d8a26dd80b301f5"
+  },
+  {
+    "path": "Yardim_files/kombo1.jpg",
+    "size": 64444,
+    "sha256": "ff8429210c1202842687ec2ebd973222d38c47af4b33775632048cb551a97460"
+  },
+  {
+    "path": "Yardim_files/kombo2.jpg",
+    "size": 36016,
+    "sha256": "c8ed1bfe9e0edf6c7691bfb9962bf22dfbd143a69d427a65d7e8559f453060ca"
+  },
+  {
+    "path": "Yardim_files/kombo3.jpg",
+    "size": 52077,
+    "sha256": "de1d1cdd6bc6e1d0ffe0f2d1c63182641a5d6d6abfdfcffaf20fd79a8559bb3f"
+  },
+  {
+    "path": "Yardim_files/main.jpg",
+    "size": 83906,
+    "sha256": "6fcded61ce5379fcfa9523064a1851380bace4853839c14da79580e4c2981cf9"
+  },
+  {
+    "path": "Yardim_files/mission.jpg",
+    "size": 91936,
+    "sha256": "57ad48f2e85395107a1d98864d7c20c93257a8f24e96e438ddc7f2d46dba93b2"
+  },
+  {
+    "path": "Yardim_files/sc_logo.jpg",
+    "size": 57921,
+    "sha256": "6d420c73d16116a125fb0efcd3aa4bf087206fb7f648b4d9cf86317354559023"
+  },
+  {
+    "path": "Yardim_files/sobee.jpg",
+    "size": 24302,
+    "sha256": "2b0d1ff3f9615e0f35ec676eb89643ee182b513a9aa76ab9cdc58ee97183d9a6"
+  },
+  {
+    "path": "Yardim_files/ttcocuk.jpg",
+    "size": 28100,
+    "sha256": "d1994a35b294a27f60907d2b08d9c5786d8ac76fa873803d8bfdd629cad64745"
+  },
+  {
+    "path": "lua5.1.dll",
+    "size": 325968,
+    "sha256": "9d06ba152d19ee373ddadbfaf3e29debc3ee2aebbfd2624f30bfac01d5904e94"
+  },
+  {
+    "path": "lua51.dll",
+    "size": 11264,
+    "sha256": "1c2d1ba8425139d45de89192d2ae4982e9581f8ae0f22b8497aa0055080237ca"
+  },
+  {
+    "path": "supercan_files.xml",
+    "size": 8188,
+    "sha256": "561ad992ee4c9deed1fca8dd35b276828f3717302603a7e8f8c562c0a517b958"
+  },
+  {
+    "path": "unins000.dat",
+    "size": 8784,
+    "sha256": "09caf5c9d7e2c70186f7921df41ced51e0c97e1ce18629d7254547c1916e2076"
+  },
+  {
+    "path": "unins000.exe",
+    "size": 723113,
+    "sha256": "8fd901e434bc9f8bacf2862aa6c6cd2bbae1e53aff96b7c37f71fb52a2f787e1"
+  },
+  {
+    "path": "update_menu.exe",
+    "size": 2696192,
+    "sha256": "edaf5c91d1b7803586bfc7247a82be2b7402dae6ffd6ae351d4f9b6e46e4231c"
+  }
+]

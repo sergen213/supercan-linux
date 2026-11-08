@@ -1,0 +1,583 @@
+{
+  "supercan.exe:004012c9": {
+    "reconstructed_name": "entry",
+    "purpose": "MSVC CRT entry: initialize security cookie, transfer to CRT startup",
+    "reviewed_signature": "void entry(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "supercan.exe:004010e9": {
+    "reconstructed_name": "__tmainCRTStartup",
+    "purpose": "Initialize CRT and invoke WinMain-like starter",
+    "reviewed_signature": "int __tmainCRTStartup(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "supercan.exe:00401000": {
+    "reconstructed_name": "supercan_starter_WinMain",
+    "purpose": "Pass command line to engine_open, install window icons, loop engine_frame until false, engine_close",
+    "reviewed_signature": "int __stdcall WinMain(HINSTANCE, HINSTANCE, char *commandline, int show)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1003db80": {
+    "reconstructed_name": "engine_open",
+    "purpose": "Initialize engine variable table, resource and WDF loaders, command line, window, startup message dispatch",
+    "reviewed_signature": "ENGINE_VARS * __cdecl engine_open(char *commandline, int secondary_window_or_flags)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1003cc40": {
+    "reconstructed_name": "engine_frame",
+    "purpose": "Pump Win32 messages; execute frame body when engine state allows; return continuation",
+    "reviewed_signature": "int engine_frame(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1003ccf0": {
+    "reconstructed_name": "engine_close",
+    "purpose": "Close engine and free subsystems and startup window state",
+    "reviewed_signature": "void engine_close(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1001baa0": {
+    "reconstructed_name": "engine_start_application",
+    "purpose": "Identify script/model/viewer mode, initialize subsystems, open resources, start application",
+    "reviewed_signature": "void engine_start_application(void)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1001b630": {
+    "reconstructed_name": "engine_step_frame",
+    "purpose": "First-frame script start, script/input phase, subsystems, exit check, network tick, frame tail",
+    "reviewed_signature": "int engine_step_frame(void)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10019150": {
+    "reconstructed_name": "dispatch_script_and_input",
+    "purpose": "Dispatch callbacks and key/button events, run scheduled script tasks, advance fixed-point time",
+    "reviewed_signature": "int dispatch_script_and_input(void)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10029ef0": {
+    "reconstructed_name": "index_wrs_archive",
+    "purpose": "Recognize WRS versions, decode filename fields and BE sizes, decompress WRS4 directory, build resource index",
+    "reviewed_signature": "void index_wrs_archive(int archive_index)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1002a4a0": {
+    "reconstructed_name": "register_wrs_archive",
+    "purpose": "Deduplicate/open resource package, store archive handle, invoke WRS indexer",
+    "reviewed_signature": "int register_wrs_archive(char *path)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10029e10": {
+    "reconstructed_name": "read_u32_be",
+    "purpose": "Read four bytes from file or memory and assemble big-endian value",
+    "reviewed_signature": "uint32_t read_u32_be(FILE *file, byte **cursor)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10020f50": {
+    "reconstructed_name": "decode_lzss",
+    "purpose": "Shared 4096-ring LZSS decoder; cursor4078; initialize first4078 bytes to spaces; optional output XOR; bounded byte production",
+    "reviewed_signature": "uint32_t decode_lzss(FILE *file, byte *output, int output_size, byte *source, int packed_size, byte output_xor)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1002ee90": {
+    "reconstructed_name": "find_compiled_header",
+    "purpose": "Find AA55014A430200 followed by version0 or7 within supplied file bytes",
+    "reviewed_signature": "byte *find_compiled_header(byte *source, int source_size)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10010890": {
+    "reconstructed_name": "load_compiled_application",
+    "purpose": "Load file, locate compiled header, enforce author identity match, allocate executable memory, decompress application image",
+    "reviewed_signature": "int load_compiled_application(char *path)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10024750": {
+    "reconstructed_name": "load_script_text",
+    "purpose": "Load script resource through common file/resource API and dispatch script parser",
+    "reviewed_signature": "int load_script_text(char *path, int mode)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1002a790": {
+    "reconstructed_name": "load_resource_or_file",
+    "purpose": "Resolve common file/resource access and packed member loading",
+    "reviewed_signature": "byte *load_resource_or_file(char *path, int *size_out, int option, int flags)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10038580": {
+    "reconstructed_name": "load_starter_wdf",
+    "purpose": "Validate WDF and fix up relative pointers; otherwise construct default starter definition",
+    "reviewed_signature": "int load_starter_wdf(byte *wdf, HINSTANCE instance)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:100377c0": {
+    "reconstructed_name": "relocate_starter_wdf",
+    "purpose": "Fix relative window/string/bitmap/list pointers against WDF base and collect window feature mask",
+    "reviewed_signature": "uint32_t relocate_starter_wdf(byte *wdf)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:10037c50": {
+    "reconstructed_name": "find_wdf_window",
+    "purpose": "Traverse WDF window list by definition type; return matching window pointer",
+    "reviewed_signature": "int find_wdf_window(void **window_out, unsigned type)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1007dec0": {
+    "reconstructed_name": "initialize_d3d_application",
+    "purpose": "Create IDirect3D9 with SDK32, enumerate adapters; second stage uses windows/capabilities/device lifecycle",
+    "reviewed_signature": "HRESULT __thiscall initialize_d3d_application(CD3DApplication *self, int stage)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:100115e0": {
+    "reconstructed_name": "A6_DLLAPI",
+    "purpose": "Register plugin host API pointer, resolve engine callbacks and return bridge version630",
+    "reviewed_signature": "int __cdecl A6_DLLAPI(ENGINE_VARS *host)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:1000ff30": {
+    "reconstructed_name": "initialize_physx_sdk_scene",
+    "purpose": "Create PhysX SDK with version0x02080300, allocator/error callbacks, scene and controller state",
+    "reviewed_signature": "int initialize_physx_sdk_scene(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:10010a50": {
+    "reconstructed_name": "step_physx_scene",
+    "purpose": "Advance simulation and controller state then synchronize actor shapes with engine entities",
+    "reviewed_signature": "void step_physx_scene(void)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:100102f0": {
+    "reconstructed_name": "release_physx_sdk_scene",
+    "purpose": "Release controller manager, scene, SDK and allocator",
+    "reviewed_signature": "void release_physx_sdk_scene(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:1000fb00": {
+    "reconstructed_name": "move_character_controller",
+    "purpose": "Convert fixed-point motion and route to SDK character-controller move helper",
+    "reviewed_signature": "int move_character_controller(ENTITY *, VECTOR *, int mode)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:10010dd0": {
+    "reconstructed_name": "actor_for_entity",
+    "purpose": "Use entity actor cache+0x270 or scan scene actors/shapes by entity ID",
+    "reviewed_signature": "NxActor *actor_for_entity(ENTITY *)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:1000c8a0": {
+    "reconstructed_name": "MyContactReport_onContact",
+    "purpose": "Translate PhysX contact pairs to engine entity script event0x1800; preserve me/you context",
+    "reviewed_signature": "void __thiscall MyContactReport_onContact(MyContactReport *, NxContactPair *, int flags)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "ackphysX.dll:1000cc80": {
+    "reconstructed_name": "TriggerCallback_onTrigger",
+    "purpose": "Translate trigger callbacks to engine event0x2800; preserve me/you context",
+    "reviewed_signature": "void __thiscall TriggerCallback_onTrigger(TriggerCallback *, NxShape *, NxShape *, int status)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; original engine behavior remains a reconstruction target"
+  },
+  "acknex.dll:1007db60": {
+    "reconstructed_name": "create_d3d9_device",
+    "purpose": "Select device creation flags and invoke IDirect3D9::CreateDevice; initialize device lifecycle virtual hooks",
+    "reviewed_signature": "HRESULT __thiscall create_d3d9_device(CD3DApplication *self)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; requires rendering compatibility reconstruction"
+  },
+  "acknex.dll:100117a0": {
+    "reconstructed_name": "load_link_application",
+    "purpose": "Load compiled application or compile script text, link image to engine and register named callbacks",
+    "reviewed_signature": "void *load_link_application(char *path_or_source, int compile_source_mode)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; image bindings and ABI remain reconstruction target"
+  },
+  "acknex.dll:10010ac0": {
+    "reconstructed_name": "register_compiled_callbacks",
+    "purpose": "Enumerate named compiled functions, bind names containing _event, and select main image-relative offset",
+    "reviewed_signature": "void register_compiled_callbacks(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Read-only symbol seeding in tools/ghidra/RecoverOverlay.java; no native execution equivalent"
+  },
+  "acknex.dll:100fe2e0": {
+    "reconstructed_name": "enumerate_compiled_functions",
+    "purpose": "Read packed function records and corresponding NUL names, return next function after previous address",
+    "reviewed_signature": "void *enumerate_compiled_functions(byte *image, char *name_out, void *previous)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Read-only symbol seeding in tools/ghidra/RecoverOverlay.java; no native execution equivalent"
+  },
+  "supercan-overlay.bin:005bb0bd": {
+    "reconstructed_name": "main",
+    "purpose": "Original compiled SuperCan main; performs launcher startup validation, settings/registry and subsystem startup before game orchestration",
+    "reviewed_signature": "void main(void)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented; decoded-image code is analyzed only, never executed"
+  },
+  "acknex.dll:1006e4a0": {
+    "reconstructed_name": "decode_wmb_object_records",
+    "purpose": "Traverse WMB object offset table; OLD_ENTITY3 byte72 selects filename13/action20 or shared long filename33 with no action; preserve transform, skills and flags",
+    "reviewed_signature": "void decode_wmb_object_records(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered rule informs native world reader; original runtime object creation not implemented"
+  },
+  "acknex.dll:1006f4d0": {
+    "reconstructed_name": "load_geometry_resource",
+    "purpose": "Load original filename before extension dispatch; decode WMB or MDL data; return no geometry on missing resource",
+    "reviewed_signature": "void *load_geometry_resource(char *filename, int mode)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented as original runtime; decoded assets are analyzed separately"
+  },
+  "acknex.dll:100425c0": {
+    "reconstructed_name": "instantiate_world_entity",
+    "purpose": "Instantiate converted world entity record using filename at runtime offset73, preserve entity when geometry resolution fails",
+    "reviewed_signature": "ENTITY *instantiate_world_entity(void *converted_record)",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "Not implemented as original runtime; native scene representation is separate"
+  },
+  "acknex.dll:1006b700": {
+    "reconstructed_name": "load_wmb_palette",
+    "purpose": "Use WMB LIST0 descriptor, skip16 bytes and copy256 RGB triplets; route copied palette through rendering policy",
+    "reviewed_signature": "int load_wmb_palette(const uint32_t *lump_descriptor)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Verified source palette boundary available to native world/model reader"
+  },
+  "acknex.dll:1006a780": {
+    "reconstructed_name": "apply_world_palette_policy",
+    "purpose": "With active render wrapper, normalize black/white endpoint and very dark palette entries in place, then apply palette",
+    "reviewed_signature": "void apply_world_palette_policy(byte *rgb768)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered rendering policy; no claim of full rendering parity"
+  },
+  "acknex.dll:10032ca0": {
+    "reconstructed_name": "expand_rgb_palette",
+    "purpose": "Expand256 source RGB triplets unchanged into PALETTEENTRY RGB plus alpha255",
+    "reviewed_signature": "void expand_rgb_palette(PALETTEENTRY *output, const byte *rgb768)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Verified channel mapping available to native indexed texture decoder"
+  },
+  "ackphysX.dll:10004d20": {
+    "reconstructed_name": "pX_setsteprate",
+    "purpose": "Convert fixed-point rate to reciprocal timestep and call scene timing method; nonzero rate requires nonnull initialized NxScene, fault RVA4d61 dereferences its vtable",
+    "reviewed_signature": "var __cdecl pX_setsteprate(var rate, var iterations, var timing_method)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Not implemented; original runtime prerequisite is initialized PhysX scene"
+  },
+  "acknex.dll:101328d0": {
+    "reconstructed_name": "relocate_compiled_image",
+    "purpose": "Bind named import slots, add runtime code base to original function slots and runtime data base to listed data-pointer relocations",
+    "reviewed_signature": "void relocate_compiled_image(byte *image)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Read-only bindings analyzer implemented; original dynamic execution/linking not implemented"
+  },
+  "acknex.dll:10132770": {
+    "reconstructed_name": "resolve_compiled_import",
+    "purpose": "Resolve registered native names or module!export fallback from packed name;module!export binding",
+    "reviewed_signature": "void *resolve_compiled_import(char *packed_name)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Static known-build registration/export mapping only; unresolved imports preserved"
+  },
+  "acknex.dll:100ff2b0": {
+    "reconstructed_name": "initialize_compiled_metadata_objects",
+    "purpose": "Deserialize XML metadata and apply three priority passes of typed allocation/parse/init callbacks to image data-relative slots",
+    "reviewed_signature": "void initialize_compiled_metadata_objects(byte *image)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Typed original metadata extracted; runtime object construction not implemented"
+  },
+  "acknex.dll:100fe1c0": {
+    "reconstructed_name": "lookup_compiled_function_frame",
+    "purpose": "Locate original function containing code address and recover descriptor incoming argument and local snapshot byte counts",
+    "reviewed_signature": "int lookup_compiled_function_frame(byte *image, void *code_address, char *name, int *local_bytes, int *incoming_bytes)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Descriptor extraction implemented; coroutine execution not implemented"
+  },
+  "acknex.dll:1000fa00": {
+    "reconstructed_name": "compiled_wait",
+    "purpose": "Snapshot current compiled local frame, enqueue native continuation and unwind that function to its caller; not whole-stack suspension",
+    "reviewed_signature": "unknown_return __cdecl compiled_wait(var32 delay); custom caller unwind",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Continuation ABI documented; no scheduler implementation"
+  },
+  "acknex.dll:1000fd30": {
+    "reconstructed_name": "resume_compiled_continuation",
+    "purpose": "Copy saved frame, reconstruct EBX/EBP/ESP and jump to saved resume IP; four raw stack arguments, no full register restore",
+    "reviewed_signature": "void resume_compiled_continuation(uint32 resume_ip, byte *saved_frame, int frame_bytes, uint32 resume_ip_minus_ebx)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Continuation ABI documented; no scheduler implementation"
+  },
+  "supercan-overlay.bin:0059a563": {
+    "reconstructed_name": "can_tunel_player",
+    "purpose": "Initialize my angles, skills, event and numerical flags; create tunnel physics box with original action, calculate bounds, call separate can_tunel_wait",
+    "reviewed_signature": "void can_tunel_player(void); incoming0 bytes, local frame0xa0",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Setup contract recovered; not a native movement controller"
+  },
+  "supercan-overlay.bin:0059a3aa": {
+    "reconstructed_name": "can_tunel_wait",
+    "purpose": "Original separate tunnel continuation function, reached by player setup; its own frame is suspended by wait",
+    "reviewed_signature": "void can_tunel_wait(void); incoming0 bytes, local frame0x34",
+    "confidence": "HIGH CONFIDENCE",
+    "native_equivalent": "No native implementation; numerical behavior remains a reconstruction target"
+  },
+  "supercan-overlay.bin:0040af48": {
+    "reconstructed_name": "camera_path_loop",
+    "purpose": "Original camera continuation with exactly one four-byte incoming argument and local frame0x2084; source argument/return semantics not yet fully reconstructed",
+    "reviewed_signature": "unknown_return camera_path_loop(opaque32 compiled_argument_0); incoming4 bytes, local frame0x2084",
+    "confidence": "CONFIRMED ABI; camera algorithm not fully reconstructed",
+    "native_equivalent": "No native implementation; invalid 42-argument automatic prototype corrected to observed argument width"
+  },
+  "PhysXLoader.dll:100010d0": {
+    "reconstructed_name": "discover_physx_core",
+    "purpose": "Try gated local PhysXCore load, then NVIDIA and Ageia PhysXCore Path registry values with version suffix and DLL filename",
+    "reviewed_signature": "void discover_physx_core(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original reference prerequisite only; not native physics implementation"
+  },
+  "supercan-overlay.bin:005adc0b": {
+    "reconstructed_name": "encode_random_locfx",
+    "purpose": "Encode original random filler: initial byte plus L additional bytes in36..125 and delimiter126",
+    "reviewed_signature": "unknown_return encode_random_locfx(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005adf7d": {
+    "reconstructed_name": "encode_key_locfx",
+    "purpose": "Choose key36..125, store rec_key_no, emit one-byte key plus delimiter126",
+    "reviewed_signature": "unknown_return encode_key_locfx(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005ae113": {
+    "reconstructed_name": "encode_isim_locfx",
+    "purpose": "Obfuscate original oyuncu_posta_str bytes using key/index offsets and store plaintext byte sum; identity guard is preserved",
+    "reviewed_signature": "unknown_return encode_isim_locfx(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005ae5c8": {
+    "reconstructed_name": "encode_sayi_locfx",
+    "purpose": "Format signed Q22.10 value, obfuscate using key/identity sum/record ordinal, append delimiter126",
+    "reviewed_signature": "unknown_return encode_sayi_locfx(var32 value, var32 one_based_record_ordinal)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005aeb58": {
+    "reconstructed_name": "decoder_sayi_locfx",
+    "purpose": "Read and decode one original ordinal-dependent numeric record; use original float32-first conversion",
+    "reviewed_signature": "unknown_return decoder_sayi_locfx(var32 one_based_record_ordinal)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005b940a": {
+    "reconstructed_name": "main_genel_save",
+    "purpose": "Write complete general save with2fillers,key,identity,and80total numeric records including marker37129",
+    "reviewed_signature": "unknown_return main_genel_save(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005ba082": {
+    "reconstructed_name": "main_genel_load",
+    "purpose": "Read general save, preserve exact identity check, decode80total numeric records including marker37129",
+    "reviewed_signature": "unknown_return main_genel_load(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005b8729": {
+    "reconstructed_name": "main_check_save",
+    "purpose": "Write checkpoint with3fillers,key,identity,and17+Ntotal numeric records including marker64871, then general save",
+    "reviewed_signature": "unknown_return main_check_save(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005af0a9": {
+    "reconstructed_name": "gamedata_load_locfx",
+    "purpose": "Parse checkpoint while preserving exact current identity/checkpoint guards; decode17+Ntotal numeric records",
+    "reviewed_signature": "unknown_return gamedata_load_locfx(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:005b1ec0": {
+    "reconstructed_name": "main_check_load",
+    "purpose": "Apply checkpoint state through all original0..9scene branches, entity/environment/position restoration, then general save",
+    "reviewed_signature": "unknown_return main_check_load(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:00580eeb": {
+    "reconstructed_name": "pfcan_main_roket",
+    "purpose": "Complete original movement/control routine:22246reachable instructions,312inline conversions,7wait sites,late PhysX and legacycollision branches",
+    "reviewed_signature": "unknown_return pfcan_main_roket(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "supercan-overlay.bin:0041c5c4": {
+    "reconstructed_name": "player_fizik_ekle",
+    "purpose": "Initialize tunnel physics-box action flags andskills; no physicalactor creation call occurs in this action",
+    "reviewed_signature": "unknown_return player_fizik_ekle(void)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:1000b210": {
+    "reconstructed_name": "file_str_readto",
+    "purpose": "Consume first-byte delimiter with exact token/EOF/truncation semantics; return full token count scaled1024",
+    "reviewed_signature": "var32 file_str_readto(FILE *handle, STRING *destination, const char *delimiter, var32 limit)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:1000aee0": {
+    "reconstructed_name": "file_str_write",
+    "purpose": "Write only byte strlen through fwrite; no implicit delimiter/newline; return bytes scaled1024",
+    "reviewed_signature": "var32 file_str_write(FILE *handle, const STRING *text)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:100069b0": {
+    "reconstructed_name": "str_to_num",
+    "purpose": "Numeric prefix check then atof, float32 store, exact1024scale, truncation helper; no range saturation",
+    "reviewed_signature": "var32 str_to_num(const STRING *text)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:100069e0": {
+    "reconstructed_name": "str_for_num",
+    "purpose": "Integral Q22.10 uses%d; fractional uses float32 then%.3f with original decimal ties away fromzero",
+    "reviewed_signature": "STRING *str_for_num(STRING *destination, var32 value)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10006ba0": {
+    "reconstructed_name": "str_to_asc",
+    "purpose": "Return first unsigned byte scaled1024; no index",
+    "reviewed_signature": "var32 str_to_asc(const STRING *text)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10006bc0": {
+    "reconstructed_name": "str_for_asc",
+    "purpose": "Overwrite first byte, retain existing suffix, reject codes>255 but narrow negatives modulo256",
+    "reviewed_signature": "STRING *str_for_asc(STRING *text, var32 code)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10006d70": {
+    "reconstructed_name": "str_clip",
+    "purpose": "Remove N leading units, with arithmetic-right-shifted Q22.10 count and exact bounds",
+    "reviewed_signature": "STRING *str_clip(STRING *text, var32 remove_count)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10006e00": {
+    "reconstructed_name": "str_trunc",
+    "purpose": "Remove N trailing units rather than retaining N; invalid count returnsNULL without mutation",
+    "reviewed_signature": "STRING *str_trunc(STRING *text, var32 remove_count)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10006450": {
+    "reconstructed_name": "str_len",
+    "purpose": "Return logical unit count scaled1024; recognized wide text counts16-bit units",
+    "reviewed_signature": "var32 str_len(const STRING *text)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:100067f0": {
+    "reconstructed_name": "str_cmp",
+    "purpose": "Case-sensitive full equality returns1024 or0, not lexical ordering",
+    "reviewed_signature": "var32 str_cmp(const STRING *left, const STRING *right)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10005000": {
+    "reconstructed_name": "accelerate",
+    "purpose": "Update speed and return displacement with actual binary32/x87 store boundaries and stored-double truncation; pf uses friction0",
+    "reviewed_signature": "var32 accelerate(var32 *speed, var32 acceleration, var32 friction)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:10153b20": {
+    "reconstructed_name": "stored_double_to_signed_integer",
+    "purpose": "Actual SSE CVTTSD2SI or x87 correction helper truncates towardzero; distinct from inline FISTPdword",
+    "reviewed_signature": "int32 stored_double_to_signed_integer(x87_ST0)",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Original behavior recovered in private static contracts; no original runtime/native backend implementation claimed by analysis tools"
+  },
+  "acknex.dll:1005aee0": {
+    "reconstructed_name": "resolve_bone_token",
+    "purpose": "Resolve one-based small integer token or case-insensitive exact full bone name to zero-based bone index. Requires model and primary pose pointer.",
+    "reviewed_signature": "resolve_bone_token \u2014 cdecl stack(entity,bone_token); integer EAX result, -1 on absent model/primary pose or out of range/not found.",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:1005b0a0": {
+    "reconstructed_name": "mutate_bone_pose",
+    "purpose": "Mutate selected pose local bone matrix around cumulative bind pivot, or reset bone/branch.",
+    "reviewed_signature": "mutate_bone_pose \u2014 cdecl stack(entity,bone_token,float3_argument_or_null,mode); success EAX=0x400, resolver failure EAX=0. Float3 passed by public wrappers after Q10-to-float conversion10043fd0.",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:1005bca0": {
+    "reconstructed_name": "query_named_bone",
+    "purpose": "Resolve named bone and invoke common query; return supplied output pointer or0 on unresolved name.",
+    "reviewed_signature": "query_named_bone \u2014 cdecl stack(output_fixed3,entity,bone_token,query_mode); call1005b880(output,entity,index,mode,0).",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:1005b880": {
+    "reconstructed_name": "query_entity_vertex_or_bone",
+    "purpose": "Common vertex/normal/local-to-world and bone position/angle query.",
+    "reviewed_signature": "query_entity_vertex_or_bone \u2014 cdecl stack(output_fixed3,entity,index_or_vertex_q10,mode,input_fixed3_or_null); EAX output pointer or0 for null output/entity, absent model, or out-of-range bone.",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:1005b590": {
+    "reconstructed_name": "deform_runtime_vertex",
+    "purpose": "CPU position/normal skinning of one runtime source vertex; updates model deformed bounds only in transformed path.",
+    "reviewed_signature": "deform_runtime_vertex \u2014 fastcall ECX=output6float,EDX=input_runtime_vertex; stack(weight_record_pointer,count); ret8. Source rigid bone is i32+0x28 (not float).",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:10050d30": {
+    "reconstructed_name": "select_gpu_bone_palette",
+    "purpose": "Exact GPU bone palette selector.",
+    "reviewed_signature": "select_gpu_bone_palette \u2014 cdecl stack(entity); EAX bool",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "acknex.dll:1005b4f0": {
+    "reconstructed_name": "copy_primary_bone_palette",
+    "purpose": "Copy primary derived bone matrices into GPU effect palette without transpose or inverse.",
+    "reviewed_signature": "copy_primary_bone_palette \u2014 fastcall ECX=output contiguous64-byte matrices,EDX=entity;stack(count);ret4.",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  },
+  "supercan-overlay.bin:003b0c45": {
+    "reconstructed_name": "nesne_menu_Can",
+    "purpose": "Initialize the menu actor and backpack, hair and face accessories; while Game_Level_Active, reset bones, steer the head, submit additive looping otur animation, advance Q10 phase from time_step and menu_can_animhiz, attach accessories to Spine1/Head and wait one tick.",
+    "reviewed_signature": "unknown_return nesne_menu_Can(void) \u2014 compiled PIC EBX=image base+0x45; descriptor incoming argument bytes=0; snapshot/local frame=720 bytes; RET; semantic return type unknown.",
+    "confidence": "CONFIRMED",
+    "native_equivalent": "Recovered static interface only; no native runtime implementation."
+  }
+}
