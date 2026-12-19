@@ -1,5 +1,7 @@
 # SuperCan Linux
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X4J02COYWB)
+
 A native Linux reconstruction of the Turkish game **SuperCan**, reverse-engineered from the original Windows release (3D GameStudio A8 engine). It reads your own original game files as data; no Windows code is run and Wine is not used.
 
 **Status: early, not playable.** The native host decodes all original resource archives, loads the original worlds and models, builds the 820 compiled script objects and runs the original compiled `main`/`_startup` code through the first frame. It then stops at the first engine routine that is not ported yet with an explicit error naming its address. Gameplay, the full renderer, the launcher and the updater are not done yet. See [Progress](docs/PROGRESS.md) and [Known issues](docs/KNOWN_ISSUES.md).
